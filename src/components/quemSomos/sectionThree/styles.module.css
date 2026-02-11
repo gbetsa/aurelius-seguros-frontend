@@ -1,0 +1,124 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 3rem;
+
+    h2 {
+        font-size: 38px;
+        font-weight: 600;
+        color: #424242;
+    }
+
+    span {
+        color: #2F9D52;
+    }
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.card {
+    width: 23%;
+    background-color: #ffff;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    padding: 2rem;
+    transition: background 0.3s ease, transform 0.3s ease;
+
+    img {
+        width: 120px;
+        height: 120px;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .text {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        color: #424242;
+
+        h3 {
+            font-size: 22px;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        p {
+            font-size: 18px;
+            font-weight: 400;
+            text-align: start;
+        }
+
+        ;
+    }
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+@media screen and (max-width: 1919px) {
+    .container {
+        h2 {
+            font-size: 32px;
+        }
+    }
+
+    .card {
+        gap: 2rem;
+
+        img {
+            width: 100px;
+            height: 100px;
+        }
+
+        .text {
+            h3 {
+                font-size: 18px;
+            }
+
+            p {
+                font-size: 14px;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        h2 {
+            font-size: 26px;
+        }
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .card {
+        img{
+            width: 80px;
+            height: 80px;
+        }
+        .text {
+            h3 {
+                font-size: 16px;
+            }
+
+            p {
+                font-size: 12px;
+            }
+        }
+    }
+}

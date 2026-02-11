@@ -1,0 +1,163 @@
+.container {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.filter {
+    display: flex;
+    gap: 1.5rem;
+    flex-direction: column;
+    width: 20%;
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+    .btn {
+        border: none;
+        background-color: transparent;
+        cursor: pointer;
+        text-align: start;
+        font-size: 18px;
+        font-weight: 400;
+        color: #454545;
+        transition: all 0.3s ease;
+        border-bottom: 1px solid transparent;
+        width: fit-content;
+    }
+
+    .btn:hover,
+    .active {
+        color: #4285F4;
+        border-bottom: 1px solid #4285F4;
+    }
+}
+
+.faq {
+    width: 80%;
+    padding: 0 2rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.accordionItem {
+    margin-bottom: 8px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.15);
+}
+
+.accordionHeader {
+    width: 100%;
+    text-align: left;
+    background-color: white;
+    padding: .5rem 1rem;
+    cursor: pointer;
+    font-weight: bold;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 20px;
+    color: #454545;
+    font-weight: 500;
+}
+
+.accordionContent {
+    padding: 12px 16px;
+    background-color: #f9f9f9;
+    border-top: 1px solid #eee;
+
+    p {
+        font-size: 16px;
+        font-weight: 400;
+        color: #454545;
+    }
+}
+
+.arrow {
+    background-color: #2F9D52;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    padding: .5rem 1rem;
+    border-radius: 10px;
+    border: 2px solid rgba(113, 113, 113, 0.2);
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.arrowIcon {
+    width: 24px;
+    height: 24px;
+    transition: transform 0.3s ease;
+}
+
+.arrowIcon.open {
+    transform: rotate(180deg);
+    /* vira a seta para cima */
+}
+
+@media screen and (max-width: 1919px) {
+    .filter {
+        width: 25%;
+        padding: 1.5rem;
+        gap: 1rem;
+
+        .btn {
+            font-size: 16px;
+        }
+    }
+
+    .accordionHeader {
+        font-size: 14px;
+    }
+
+    .accordionContent {
+        p {
+            font-size: 12px;
+        }
+    }
+
+    .arrow {
+        padding: .4rem .8rem;
+    }
+
+    .arrowIcon {
+        width: 15px;
+        height: 15px;
+    }
+
+    .faq {
+        width: 75%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        gap: 1rem;
+    }
+
+    .faq {
+        width: 60%;
+        padding: 0;
+    }
+
+    .filter {
+        width: 35%;
+        padding: .5rem;
+        gap: 1rem;
+
+        .btn {
+            font-size: 12px;
+            margin: 0;
+        }
+    }
+
+    .accordionHeader {
+        margin-bottom: 0
+    }
+}

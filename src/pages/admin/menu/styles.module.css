@@ -1,0 +1,153 @@
+.container {
+    /* position: fixed; */
+    background-color: #ffffff;
+    height: 100vh;
+    width: 15vw;
+    box-shadow: 0 5px 4px rgba(0, 0, 0, 0.25);
+
+}
+
+.header {
+    display: flex;
+}
+
+.logo {
+    width: fit-content;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    padding: 1rem;
+
+    img {
+        width: 150px;
+    }
+}
+
+.menssage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    gap: 1rem;
+    position: relative;
+
+    img {
+        width: 30px;
+        cursor: pointer;
+        filter: opacity(0.2);
+        transition: all 0.3s ease;
+    }
+
+    img:hover {
+        filter: opacity(1) brightness(0) saturate(100%) invert(22%) sepia(42%) saturate(702%) hue-rotate(173deg) brightness(93%) contrast(88%);
+    }
+
+    .selectedIcon {
+        filter: brightness(0) saturate(100%) invert(22%) sepia(42%) saturate(702%) hue-rotate(173deg) brightness(93%) contrast(88%);
+        opacity: 1;
+    }
+
+    .iconMessage {
+        position: relative;
+
+        .badge {
+            min-width: 15px;
+            min-height: 15px;
+            border-radius: 50%;
+            background-color: #4285F4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            font-size: 0.8rem;
+            padding: 2px;
+            font-weight: 600;
+            position: absolute;
+            top: 0;
+            right: 0;
+            pointer-events: none;
+        }
+    }
+}
+
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+
+    h2 {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #424242;
+    }
+
+    ul {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    li {
+        font-size: 1rem;
+        border: 1px solid #454545;
+        border-radius: 5px;
+        padding: 0.5rem;
+        color: #424242;
+        font-weight: 500;
+        cursor: pointer;
+        list-style: none;
+        transition: all 0.3s ease;
+    }
+
+    li:hover,
+    .active {
+        background-color: #2D5384;
+        color: #fff;
+    }
+
+    .buttonLogout {
+        padding: 1rem 1.5rem;
+        width: 100%;
+        background-color: #4285F4;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        font-size: 1rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+}
+
+@media screen and (max-width: 1919px) {
+    .container {
+        width: 20vw;
+    }
+
+    .logo img {
+        width: 120px;
+    }
+
+    .menu {
+        padding: 0 1rem;
+    }
+
+    .menu h2 {
+        font-size: 1rem;
+    }
+
+    .menu ul {
+        gap: 0.5rem;
+    }
+
+    .menu li {
+        font-size: 0.8rem;
+    }
+
+    .buttonLogout {
+        padding: 0.5rem 1rem !important;
+        font-size: 0.8rem !important;
+    }
+}

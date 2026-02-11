@@ -1,0 +1,125 @@
+.swiper {
+    padding: 1rem 0.5rem;
+    cursor: grab;
+}
+
+.swiperSlide {
+    background-color: #ffffff;
+    padding: 2rem 4rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    gap: 2rem;
+    height: 300px;
+
+    p {
+        font-size: 18px;
+        font-weight: 400;
+    }
+
+    .quote {
+        font-size: 3rem;
+        /* Maior que o texto normal */
+        color: #2F9D52;
+        /* Destaque com cor primária */
+        font-weight: bold;
+        line-height: 1;
+        margin-right: 0.3rem;
+        display: inline-block;
+        vertical-align: top;
+        font-family: 'Coustard', serif;
+        position: absolute;
+    }
+
+    .quote_2 {
+        opacity: 0;
+    }
+}
+
+.container {
+    display: flex;
+    gap: 1rem;
+    font-size: 18px;
+    font-weight: 500;
+
+    img {
+        width: 80px;
+        height: 80px;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 50%;
+        border: 2px solid #2F9D52;
+    }
+
+    .text {
+        display: flex;
+        flex-direction: column;
+        gap: 0.1rem;
+        justify-content: center;
+
+        h4 {
+            font-size: 28px;
+            font-weight: 500;
+        }
+
+        p {
+            font-size: 16px;
+            font-weight: 400;
+        }
+    }
+
+}
+
+:global(.swiper-button-next),
+:global(.swiper-button-prev) {
+    color: #2F9D52;
+}
+
+@media screen and (max-width: 1919px) {
+    .container {
+        .text {
+            h4 {
+                font-size: 20px !important;
+            }
+
+            p {
+                font-size: 14px !important;
+            }
+        }
+    }
+
+    .swiperSlide {
+        p {
+            font-size: 16px !important;
+        }
+    }
+
+
+    @media screen and (max-width: 768px) {
+        .container {
+            .text {
+                h4 {
+                    font-size: 16px !important;
+                }
+
+                p {
+                    font-size: 12px !important;
+                }
+            }
+        }
+    
+        .swiperSlide {
+            padding: 2.5rem !important;
+            p {
+                font-size: 12px !important;
+            }
+
+            .quote {
+                font-size: 2rem !important;
+            }
+        }
+        
+    }
+}

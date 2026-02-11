@@ -1,0 +1,12 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: 'Inter', sans-serif;
+}
+
+body{
+    background: linear-gradient(to right, #FFFFFF 0%, #D9EAFF 50%, #FFFFFF 100%);
+    overflow-x: hidden;
+}

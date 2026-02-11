@@ -1,0 +1,249 @@
+/* Animação de rotação */
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.modalContent {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    right: auto;
+    bottom: auto;
+    transform: translate(-50%, -50%);
+    border-radius: 12px;
+    padding: 2rem;
+    width: 60vw;
+    height: 76vh;
+    background: linear-gradient(to right, #FFFFFF 0%, #D9EAFF 50%, #FFFFFF 100%);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    outline: none;
+    z-index: 3000;
+    /* importante para tirar o outline padrão */
+    
+
+    h2 {
+        font-size: 30px;
+        font-weight: 600;
+        color: #424242;
+        margin-bottom: 2rem;
+    }
+
+    .containerLoader {
+        width: 100%;
+        height: 80%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .loader {
+        width: 48px;
+        height: 48px;
+        border: 5px solid #ffffff;
+        border-top: 5px solid #2F9D52;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        border: 5px solid rgba(0, 0, 0, 0.1);
+        border-top: 5px solid #2F9D52;
+    }
+
+    form {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: space-between;
+
+        .group {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            width: 49%;
+        }
+
+        .groupTextArea {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            width: 100%;
+
+            textarea {
+                max-width: 100%;
+                min-width: 100%;
+                max-height: 200px;
+                min-height: 200px;
+                border: 1px solid #C4C4C4;
+                border-radius: 5px;
+                padding: 0.5rem;
+                font-size: 16px;
+                font-weight: 400;
+                color: #424242;
+            }
+        }
+
+        label {
+            font-size: 18px;
+            font-weight: 400;
+            color: #424242;
+            width: fit-content;
+        }
+
+        input {
+            border: 1px solid #C4C4C4;
+            border-radius: 5px;
+            padding: 0.5rem;
+            font-size: 16px;
+            font-weight: 400;
+            color: #424242;
+            width: 100%;
+        }
+
+        select {
+            border: 1px solid #C4C4C4;
+            border-radius: 5px;
+            padding: 0.5rem;
+            font-size: 16px;
+            font-weight: 400;
+            color: #424242;
+            width: 100%;
+
+            option {
+                border: 1px solid #C4C4C4;
+                border-radius: 5px;
+                padding: 0.5rem;
+                font-size: 16px;
+                font-weight: 400;
+                color: #424242;
+                width: 100%;
+            }
+
+        }
+
+        .groupCaptcha {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+    }
+}
+
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+}
+
+@media screen and (max-width: 1919px) {
+    .modalContent {
+        width: 75vw;
+        height: 95vh;
+
+        h2 {
+            font-size: 24px;
+        }
+
+        form {
+            gap: 0.5rem;
+
+            label {
+                font-size: 16px;
+            }
+
+            input {
+                font-size: 14px;
+            }
+
+            select {
+                font-size: 14px;
+
+                option {
+                    font-size: 14px;
+                }
+            }
+
+            .group {
+                gap: 0.5rem;
+            }
+
+            .groupTextArea {
+                textarea {
+                    font-size: 14px;
+                    max-height: 150px;
+                    min-height: 150px;
+                }
+            }
+
+        }
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .modalContent {
+        width: 90vw;
+        height: 95vh;
+        gap: .5rem;
+        padding: 1rem 2rem;
+
+        h2 {
+            font-size: 20px;
+        }
+
+        form {
+            gap: .5rem;
+
+            label {
+                font-size: 14px;
+            }
+
+            input {
+                font-size: 12px;
+            }
+
+            select {
+                font-size: 12px;
+
+                option {
+                    font-size: 12px;
+                }
+            }
+
+            .group {
+                gap: 0.5rem;
+                width: 100%;
+            }
+
+            .groupTextArea {
+                textarea {
+                    font-size: 12px;
+                    max-height: 100px;
+                    min-height: 100px;
+                }
+            }
+
+            .groupCaptcha {
+                width: 100% !important;
+                gap: 0.5rem;
+                justify-content: center;
+
+                .recaptcha {
+                    transform: scale(0.9);
+                    /* Ajuste o valor conforme necessário */
+                    transform-origin: 0 0;
+                    /* Alinha no canto superior esquerdo */
+                }
+            }
+
+        }
+    }
+
+}

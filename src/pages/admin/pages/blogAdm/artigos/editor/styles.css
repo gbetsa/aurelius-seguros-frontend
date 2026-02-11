@@ -1,0 +1,41 @@
+.ProseMirror {
+  padding: .5rem;
+  border: none;
+  border-radius: 6px;
+  background: #fff;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color: #333;
+  outline: none;
+  cursor: text;
+}
+
+.ProseMirror p {
+  margin: 0 0 1rem 0;
+}
+
+.ProseMirror h1 {
+  font-size: 1.8em;
+  margin-bottom: 0.5em;
+}
+
+.ProseMirror ul {
+  padding-left: 1.5em;
+  list-style-type: disc;
+}
+
+.ProseMirror li {
+  margin-bottom: 0.5em;
+}
+
+.modal {
+  border-radius: 5px;
+  border: 1px solid #C4C4C4;
+}
+
+@media screen and (max-width: 1919px) {
+  .ProseMirror {
+    font-size: 12px;
+  }
+  
+}

@@ -1,0 +1,88 @@
+.sectionOne {
+    padding-top: 3rem;
+}
+
+.container {
+    width: 100%;
+    height: 30vh;
+    position: relative;
+    border-radius: 20px;
+}
+
+.container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+
+.text {
+    position: absolute;
+    top: 72%;
+    left: 52%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    color: #fff;
+    text-align: start;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+
+    h3 {
+        font-size: 36px;
+        font-weight: 500;
+    }
+
+    p {
+        font-size: 16px;
+        font-weight: 400;
+    }
+}
+
+.overlay_1{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 70%;
+    background: linear-gradient(to top, rgb(0, 0, 0), transparent);
+    border-radius: 10px;
+}
+
+@media screen and (max-width: 1919px) {
+
+    .text {
+        top: 70%;
+
+        h3 {
+            font-size: 30px;
+        }
+
+        p {
+            font-size: 14px;
+        }
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .sectionOne{
+        padding-top: 4rem;
+    }
+
+    .text{
+        top: 75%;
+        left: 55%;
+        padding: 0 2rem 0 0;
+
+        h3{
+            font-size: 20px;
+
+        }
+
+        p{
+            font-size: 12px;
+        }
+    }
+}

@@ -1,0 +1,47 @@
+.swiperSlide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .container {
+
+        img {
+            width: 150px;
+
+            filter: grayscale(1) brightness(1.7) contrast(0.5);
+            transition: all 0.3s ease;
+        }
+
+        img:hover {
+            filter: grayscale(0) brightness(1) contrast(1);
+        }
+    }
+
+}
+
+.swiper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.container {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor : grab;
+}
+
+@media screen and (max-width: 1919px) {
+
+    .swiperSlide {
+        .container {
+            img {
+                width: 100px;
+            }
+        }
+    }
+    
+}

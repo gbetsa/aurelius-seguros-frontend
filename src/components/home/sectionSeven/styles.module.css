@@ -1,0 +1,34 @@
+.sectionSeven{
+    width: 100%;
+    color: #454545;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    h2{
+        font-size: 38px;
+        font-weight: 600;
+    }
+
+    span{
+        color: #2F9D52;
+    }
+}
+
+@media screen and (max-width: 1919px) {
+    .sectionSeven{
+        h2{
+            font-size: 32px !important;
+        }
+    }
+    
+}
+
+@media screen and (max-width: 768px) {
+    .sectionSeven{
+        h2{
+            font-size: 26px !important;
+        }
+    }
+    
+}

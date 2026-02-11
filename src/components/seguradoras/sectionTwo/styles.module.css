@@ -1,0 +1,46 @@
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.card {
+    width: 18%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+        width: 150px;
+        /* height: 100px; */
+        object-fit: cover;
+        object-position: center;
+        filter : grayscale(1) brightness(1.7) contrast(0.5);
+        transition: all 0.3s ease;
+    }
+
+    img:hover {
+        filter: grayscale(0) brightness(1) contrast(1);
+    }
+}
+
+@media screen and (max-width: 1919px) {
+    .card {
+        width: 17%;
+
+        img {
+            width: 100px;
+        }
+    }
+}
+
+@media screen and (max-width: 1270px) {
+    .card {
+        width: 35%;
+
+        img {
+            width: 100px;
+        }
+    }
+}
