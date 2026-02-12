@@ -1,8 +1,8 @@
 # Aurelius Seguros - Frontend
 
 Bem-vindo ao repositório do site **Aurelius Seguros**. Este é um projeto moderno desenvolvido com React e Vite, focado em oferecer uma experiência premium para clientes de seguros e um painel administrativo robusto para a gestão de operações.
-
 ---
+Site: https://aureliuseguros.com.br/
 
 ## 🚀 Tecnologias Utilizadas
 
@@ -104,3 +104,4 @@ src/
 ---
 
 Este projeto foi construído para ser escalável, focado em performance e SEO.
+
